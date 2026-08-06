@@ -116,19 +116,24 @@ The following algorithms were trained:
 - Logistic Regression
 - Decision Tree
 - Random Forest
+- K-Nearest Neighbors (KNN)
+- Naive Bayes (GaussianNB)
+- Support Vector Machine (SVM)
+- Neural Network (Multi-Layer Perceptron / MLPClassifier)
 
 ---
 
 # 🔍 Hyperparameter Tuning
 
-GridSearchCV was applied to optimize the Random Forest model.
+GridSearchCV was applied to optimize models including Decision Tree, Random Forest, SVM, and Neural Network.
 
 Parameters tuned include:
 
-- n_estimators
-- max_depth
-- min_samples_split
-- min_samples_leaf
+- **Random Forest**: `n_estimators`, `max_depth`, `min_samples_split`, `min_samples_leaf`, `max_features`
+- **Decision Tree**: `criterion`, `max_depth`, `min_samples_split`, `min_samples_leaf`, `max_features`
+- **Neural Network**: `hidden_layer_sizes`, `activation`, `alpha`, `learning_rate_init`
+- **SVM**: `C`, `kernel`, `gamma`
+- **KNN**: `n_neighbors` (K cross-validation tuning)
 
 ---
 

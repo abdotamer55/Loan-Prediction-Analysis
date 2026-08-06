@@ -1,0 +1,75 @@
+{
+  "best_model": "Random Forest (Tuned)",
+  "comparison": [
+    {
+      "Model": "Random Forest (Tuned)",
+      "Accuracy": 0.8617886178861789,
+      "Precision": 0.8617021276595744,
+      "Recall": 0.9529411764705882,
+      "F1 Score": 0.9050279329608939
+    },
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.8292682926829268,
+      "Precision": 0.826530612244898,
+      "Recall": 0.9529411764705882,
+      "F1 Score": 0.8852459016393442
+    },
+    {
+      "Model": "Decision Tree",
+      "Accuracy": 0.8292682926829268,
+      "Precision": 0.8333333333333334,
+      "Recall": 0.9411764705882353,
+      "F1 Score": 0.8839779005524862
+    },
+    {
+      "Model": "Naive Bayes",
+      "Accuracy": 0.8292682926829268,
+      "Precision": 0.826530612244898,
+      "Recall": 0.9529411764705882,
+      "F1 Score": 0.8852459016393442
+    },
+    {
+      "Model": "SVM",
+      "Accuracy": 0.8292682926829268,
+      "Precision": 0.826530612244898,
+      "Recall": 0.9529411764705882,
+      "F1 Score": 0.8852459016393442
+    },
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.8130081300813008,
+      "Precision": 0.8522727272727273,
+      "Recall": 0.8823529411764706,
+      "F1 Score": 0.8670520231213873
+    },
+    {
+      "Model": "KNN",
+      "Accuracy": 0.8130081300813008,
+      "Precision": 0.8369565217391305,
+      "Recall": 0.9058823529411765,
+      "F1 Score": 0.8700564971751412
+    },
+    {
+      "Model": "Decision Tree (Tuned)",
+      "Accuracy": 0.8130081300813008,
+      "Precision": 0.8163265306122449,
+      "Recall": 0.9411764705882353,
+      "F1 Score": 0.8743169398907104
+    },
+    {
+      "Model": "Neural Network (Tuned)",
+      "Accuracy": 0.8130081300813008,
+      "Precision": 0.8369565217391305,
+      "Recall": 0.9058823529411765,
+      "F1 Score": 0.8700564971751412
+    },
+    {
+      "Model": "Neural Network",
+      "Accuracy": 0.7886178861788617,
+      "Precision": 0.7864077669902912,
+      "Recall": 0.9529411764705882,
+      "F1 Score": 0.8617021276595744
+    }
+  ]
+}

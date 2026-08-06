@@ -7,8 +7,8 @@ from Style import load_css
 # =====================================
 
 st.set_page_config(
-    page_title="Insurance Charges Prediction",
-    page_icon="🏥",
+    page_title="Loan Approval Prediction",
+    page_icon="🏦",
     layout="wide",
     initial_sidebar_state="expanded"
 )
@@ -149,7 +149,7 @@ st.divider()
 st.markdown("""
 <div class="footer">
 
-Insurance Charges Prediction Project<br>
+Loan Approval Prediction Project<br>
 
 Developed by <b>Abdelrhman Tamer</b> 💻
 
